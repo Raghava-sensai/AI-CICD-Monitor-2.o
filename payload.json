@@ -1,0 +1,10 @@
+{
+  "ref": "refs/heads/master",
+  "repository": {
+    "full_name": "local/test-repo",
+    "clone_url": "file:///app/deployment_storage/test_repo"
+  },
+  "pusher": {
+    "name": "test-user"
+  }
+}
